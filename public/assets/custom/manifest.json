@@ -1,0 +1,3 @@
+{
+  "_help": "Optional. Map a sprite key to an image in this folder to replace the built-in drawing. Keys: wp wr wb wn wk wq bp br bb bn bk bq; white knights also take wn-x and wn-melt. Example: { \"wb\": \"my-yellow-bishop.png\" }"
+}

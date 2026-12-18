@@ -1,0 +1,17 @@
+# Render "Blueprint": tells Render how to run CHESSMERS. Free plan + Upstash Redis for saved lobbies.
+services:
+  - type: web
+    name: chessmers
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      # You paste these two in on the Render screen (see DEPLOY.md, step 3).
+      - key: UPSTASH_REDIS_REST_URL
+        sync: false
+      - key: UPSTASH_REDIS_REST_TOKEN
+        sync: false
